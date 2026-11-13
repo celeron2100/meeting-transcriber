@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隱私權政策｜會議逐字稿工具</title>
+<style>
+  :root { --bg: #ffffff; --fg: #1f2328; --muted: #59636e; --link: #0969da; --line: #d1d9e0; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0d1117; --fg: #e6edf3; --muted: #9198a1; --link: #4493f8; --line: #3d444d; }
+  }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.75 "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 16px 64px; }
+  h1 { font-size: 30px; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 36px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+  .lead { color: var(--muted); margin-top: 0; }
+  a { color: var(--link); }
+  code { font-size: 15px; word-break: break-all; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>隱私權政策</h1>
+  <p class="lead">會議逐字稿工具（以下稱「本工具」）　最後更新：2026 年 11 月 13 日</p>
+
+  <h2>本工具存取哪些 Google 資料</h2>
+  <p>使用者在本工具按「連結 Google 帳號」並同意後，本工具會取得下列兩項權限：</p>
+  <ul>
+    <li><code>https://www.googleapis.com/auth/drive.readonly</code>：讀取使用者指定的雲端硬碟資料夾，列出並下載其中的錄影與錄音檔。本工具不會讀取使用者沒有指定的資料夾內容，也不能修改或刪除使用者的任何檔案。</li>
+    <li><code>https://www.googleapis.com/auth/drive.file</code>：只能建立與更新本工具自己建立的檔案，也就是「會議逐字稿」資料夾、裡面的逐字稿與執行紀錄。</li>
+  </ul>
+  <p>本工具也會讀取已連結帳號的 Email，用來在畫面上顯示是哪個帳號。</p>
+
+  <h2>資料如何使用</h2>
+  <ul>
+    <li>下載的錄影只用來在使用者自己的電腦上做語音辨識，轉錄完成後立即從電腦刪除。</li>
+    <li>產生的逐字稿上傳回同一位使用者自己的 Google 雲端硬碟。</li>
+    <li>本工具不會把錄影、逐字稿或任何 Google 帳號資料傳送給開發者或任何第三方，也沒有自己的伺服器。</li>
+    <li>本工具不用這些資料投放廣告、做使用者分析或訓練人工智慧模型，也不會出售或轉讓。</li>
+  </ul>
+
+  <h2>資料存放在哪裡</h2>
+  <p>Google 授權憑證（token）、監看資料夾的設定與處理紀錄，只存放在使用者自己電腦上的工具資料夾裡（<code>.runtime</code> 資料夾）。開發者無法取得這些資料。</p>
+
+  <h2>如何停止授權與刪除資料</h2>
+  <ul>
+    <li>在本工具中按該帳號旁的「移除」，會刪除電腦上這個帳號的授權憑證與處理紀錄。</li>
+    <li>到 Google 帳戶的「第三方應用程式和服務」頁面（<a href="https://myaccount.google.com/connections">https://myaccount.google.com/connections</a>）移除「會議逐字稿工具」，即可完全撤銷本工具的存取權。</li>
+    <li>刪除整個工具資料夾，會一併刪除電腦上所有相關資料。雲端硬碟裡的「會議逐字稿」資料夾屬於使用者自己，可以隨時自行刪除。</li>
+  </ul>
+
+  <h2>Google API 服務使用者資料政策</h2>
+  <p>本工具使用及傳輸從 Google API 取得的資訊時，遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 服務使用者資料政策</a>，包括其中的「有限使用」（Limited Use）規定。</p>
+
+  <h2>聯絡方式</h2>
+  <p>對本政策有任何問題，請寄信到 <a href="mailto:celeron2100@gmail.com">celeron2100@gmail.com</a>。</p>
+
+  <footer><a href="index.html">回到首頁</a></footer>
+</main>
+</body>
+</html>

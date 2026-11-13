@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>會議逐字稿工具</title>
+<style>
+  :root { --bg: #ffffff; --fg: #1f2328; --muted: #59636e; --link: #0969da; --line: #d1d9e0; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0d1117; --fg: #e6edf3; --muted: #9198a1; --link: #4493f8; --line: #3d444d; }
+  }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.75 "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 16px 64px; }
+  h1 { font-size: 30px; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 36px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+  p, li { color: var(--fg); }
+  .lead { color: var(--muted); margin-top: 0; }
+  a { color: var(--link); }
+  footer { margin-top: 48px; color: var(--muted); font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>會議逐字稿工具</h1>
+  <p class="lead">把會議錄影轉成繁體中文逐字稿（.txt）與字幕檔（.srt）的桌面工具，語音辨識全部在使用者自己的電腦上執行。</p>
+
+  <h2>功能</h2>
+  <ul>
+    <li>選擇電腦裡的錄影或錄音檔，產生附時間的逐字稿與字幕檔。</li>
+    <li>可選用「每晚自動轉錄」：連結使用者自己的 Google 帳號後，每晚從使用者指定的 Google 雲端硬碟資料夾下載新的錄影，在本機轉錄，再把逐字稿上傳回該使用者雲端硬碟裡的「會議逐字稿」資料夾。</li>
+    <li>可以同時連結多個 Google 帳號（例如公司帳號與個人 Gmail），每個帳號各自監看一個資料夾。</li>
+  </ul>
+
+  <h2>使用 Google 帳號資料的方式</h2>
+  <p>本工具只在使用者自己的電腦上存取該使用者授權的 Google 雲端硬碟，不會把任何資料傳到開發者或第三方的伺服器。詳細說明請看<a href="privacy.html">隱私權政策</a>。</p>
+
+  <h2>聯絡方式</h2>
+  <p>有任何問題，請寄信到 <a href="mailto:celeron2100@gmail.com">celeron2100@gmail.com</a>。</p>
+
+  <footer><a href="privacy.html">隱私權政策</a></footer>
+</main>
+</body>
+</html>
